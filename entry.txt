@@ -1,0 +1,7 @@
+BRYN HALLOWAY LOCK, 6-shot story, any img2vid:
+1 SHEET: 1024px, seed 7731, flat light: front/3q/profile/back, 5 faces (calm grin fear shout cry), 2 poses. ANCHORS, verbatim each shot: girl 9, 5.5 heads, round face, green eyes, 3 freckles left cheek, copper braid+3 teal beads, forehead goggles, mustard parka, patched elbow, red boots; only #F2B705 #0E6B6B #2B2B33. Check 3 beads+3 freckles frame 1 or redo.
+2 SHOT = ANCHORS + verb + camera lens/height/move + key light+hour + 2D cel 3px ink + NEG: extra fingers, hair change, text, colour shift.
+3 LOCK: seed 7731 all shots; sheet tile ref 0.65; LoRA 0.8 if any; 3 props+1 bg plate/loc; cut on action, 6-frame overlap.
+4 SOUND: 1 voice preset, 210Hz warm, 2.7 words/s, lines<6s; VO first, animate to it, plosives open-mouth; room tone -28 LUFS/loc; SFX on action frame ±2; music -6dB vs VO.
+5 FINISH: 2x upscale, RIFE 48fps, deflicker, H.264 CRF16 yuv420p, -14 LUFS.
+6 FIX: drift→ref 0.8; flicker→4s cuts; late mouth→audio -80ms; colour→re-grade.
